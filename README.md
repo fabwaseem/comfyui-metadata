@@ -43,4 +43,6 @@ npm start
 
 ## License
 
-Private.
+MIT, see [LICENSE](LICENSE).
+
+Built by [Waseem Anjum](https://fabwaseem.com).
